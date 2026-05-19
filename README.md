@@ -4,6 +4,8 @@ Embedded festival schedule for Pebble watches (Emery + Diorite). Browse sets by 
 
 This repo is structured so you can swap in another festival’s data without rewriting the UI.
 
+If you use this for a festival app, I just ask that you credit Eric Lindholm's Festival Schedule. Have fun, and Happy Roo.
+
 ## Quick start (new festival)
 
 1. Edit schedule data in `scripts/generate_schedule.py` (see [Schedule import format](#schedule-import-format)).
